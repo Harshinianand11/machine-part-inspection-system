@@ -1,0 +1,68 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Training artifacts
+runs/
+wandb/
+tensorboard/
+lightning_logs/
+
+# Dataset directories
+data/
+datasets/
+dataset/
+patches/
+patch_dataset/
+processed_dataset/
+intermediate_dataset/
+
+# Generated inference outputs
+outputs/*
+!outputs/images/
+!outputs/videos/
+
+outputs/images/*
+outputs/videos/*
+
+!outputs/images/.gitkeep
+!outputs/videos/.gitkeep
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Streamlit local config
+.streamlit/secrets.toml
